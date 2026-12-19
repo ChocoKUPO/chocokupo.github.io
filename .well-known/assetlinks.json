@@ -1,11 +1,17 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "kr.chocokupo.choco",
-    "sha256_cert_fingerprints": [
-      "42:06:06:99:78:E8:CB:A9:3B:90:55:70:58:38:D4:0D:EC:C5:8F:F5:B2:F3:10:B9:9C:A8:6B:17:E8:72:5F:12",
-      "03:70:04:54:65:C9:E8:04:05:CE:77:EF:98:3B:D3:53:AF:3B:CC:4C:D8:36:6F:47:74:EA:5D:56:DF:6C:B6:D0"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "kr.chocokupo.choco",
+      "sha256_cert_fingerprints": [
+        "42:06:06:99:78:E8:CB:A9:3B:90:55:70:58:38:D4:0D:EC:C5:8F:F5:B2:F3:10:B9:9C:A8:6B:17:E8:72:5F:12",
+        "03:70:04:54:65:C9:E8:04:05:CE:77:EF:98:3B:D3:53:AF:3B:CC:4C:D8:36:6F:47:74:EA:5D:56:DF:6C:B6:D0",
+        "28:8D:EB:09:34:6E:79:16:D7:9B:1A:93:2B:EA:60:3C:FA:CF:59:4E:F3:15:10:0B:A7:0A:97:2B:EC:B0:EF:B6",
+        "4F:6B:74:85:D5:54:5F:C2:8F:8A:98:F4:AC:12:DC:F3:63:FA:00:19:8D:05:B2:E0:86:E6:BE:39:7C:3F:AA:5F"
+      ]
+    }
   }
-}]
+]
