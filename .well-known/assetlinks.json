@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "kr.chocokupo.choco",
-        "sha256_cert_fingerprints": ["42:06:06:99:78:E8:CB:A9:3B:90:55:70:58:38:D4:0D:EC:C5:8F:F5:B2:F3:10:B9:9C:A8:6B:17:E8:72:5F:12"]
-      }
-    }]
